@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["index.html","main.js","package.json",".github/workflows/build-windows-exe.yml"]
+    paths: ["index.html","style.css","app.js","main.js","preload.js","package.json",".github/workflows/build-windows-exe.yml"]
 permissions:
   contents: read
 jobs:
@@ -14,7 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - run: npm install
       - name: Build portable EXE
         run: npm run dist:win
