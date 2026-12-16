@@ -1,0 +1,11 @@
+{
+  "name": "ONYX — Roblox Gaming Hub",
+  "short_name": "ONYX",
+  "description": "Your personal Roblox gaming hub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08090d",
+  "theme_color": "#09090c",
+  "icons": [{"src":"./onyx-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
