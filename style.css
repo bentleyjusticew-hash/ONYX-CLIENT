@@ -17,3 +17,38 @@ main{padding:25px clamp(18px,4vw,55px) 65px;max-width:1750px;min-width:0;flex:1;
 @media(max-width:390px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}header>span{display:none}}
 
 .hero.blox-banner{background-image:linear-gradient(90deg,#09090cf2 0%,#09090cc9 42%,#09090c24 100%);background-size:cover;background-position:center 38%;border-color:#a52c43aa}.hero.blox-banner:after{content:"";display:none}.hero-badge{position:absolute;right:28px;bottom:24px;padding:9px 14px;border:1px solid #ffffff45;border-radius:999px;background:#08090c99;color:#fff;font-size:10px;font-weight:900;letter-spacing:2px;backdrop-filter:blur(8px)}#bloxThumb{background-size:cover;background-position:center}#bloxFeatured{max-width:340px}
+
+/* ONYX 1.2 visual refinement */
+:root{--radius:18px}
+body{background:radial-gradient(ellipse at 78% -10%,#7c2034 0,transparent 31%),radial-gradient(ellipse at 8% 82%,#251521 0,transparent 38%),#08090d}
+.side{border-right-color:#ffffff12}
+.brand{letter-spacing:4px}
+.brand .mark{position:relative;overflow:hidden}
+.brand .mark:after{content:"";position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 38%,#ffffff55 50%,transparent 62%);transform:translateX(-100%);animation:onyxSheen 5s ease-in-out infinite}
+@keyframes onyxSheen{0%,65%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+main{padding-top:30px}
+header{position:sticky;top:0;z-index:3;padding:12px 0;margin:-12px 0 26px;background:linear-gradient(#08090df2,#08090dcc);backdrop-filter:blur(16px)}
+.hero{min-height:310px;border-radius:25px;padding:clamp(30px,4.5vw,58px);background-color:#17121a}
+.hero h1{max-width:720px}
+.hero .primary{min-width:145px}
+.command-strip{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 23px;margin:0 0 17px;border:1px solid #ffffff12;border-radius:18px;background:linear-gradient(110deg,#171b25,#11141c 65%,#21131b)}
+.command-strip h2{font:700 20px 'Space Grotesk';margin:6px 0}
+.command-strip p{color:var(--muted);font-size:12px;margin:0;line-height:1.6}
+.command-actions{display:flex;gap:9px;flex-wrap:wrap}
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 30px}
+.stat-card{padding:16px 18px;border:1px solid #ffffff10;border-radius:15px;background:linear-gradient(145deg,#171c26,#10131b);display:grid;gap:5px}
+.stat-card span{font-size:9px;letter-spacing:1.8px;font-weight:900;color:#9ba4b5}
+.stat-card b{font:700 27px 'Space Grotesk';color:#fff}
+.stat-card small{font-size:11px}
+.game{border-radius:18px}
+.game .thumb{height:150px}
+.gamebody{padding:15px}
+.game h3{transition:color .16s}
+.game h3:hover{color:#ff8291}
+button,input,select{border-radius:11px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.panel{border-radius:18px}
+.modal,.detailbox{border-radius:22px}
+.empty{min-height:100px;display:grid;place-items:center}
+@media(max-width:760px){.command-strip{align-items:flex-start;flex-direction:column}.stat-grid{gap:8px}.stat-card{padding:13px}.stat-card b{font-size:23px}}
+@media(max-width:480px){.stat-grid{grid-template-columns:1fr 1fr}.stat-card:last-child{grid-column:1/-1}.game .thumb{height:115px}.command-actions{width:100%}.command-actions button{flex:1}}
